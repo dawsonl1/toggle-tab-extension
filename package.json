@@ -1,0 +1,25 @@
+{
+  "name": "toggle-recent-tab",
+  "displayName": "Toggle Recent Tab",
+  "description": "Toggle between the two most recently used editor tabs",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": ["Other"],
+  "extensionKind": ["ui"],
+  "activationEvents": ["*"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "toggleRecentTab.toggle",
+        "title": "Toggle Recent Tab"
+      },
+      {
+        "command": "toggleRecentTab.toggleTerminal",
+        "title": "Toggle Recent Terminal"
+      }
+    ]
+  }
+}
